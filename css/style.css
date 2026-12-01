@@ -989,3 +989,34 @@ html, body {
     padding: 20px;
   }
 }
+
+/* Pastikan header & dropdown menu selalu berada di atas lapisan peta Leaflet */
+header {
+  position: relative;
+  z-index: 1200 !important;
+}
+
+.dropdown {
+  position: relative;
+  z-index: 1201 !important;
+}
+
+.dropdown-content {
+  z-index: 1202 !important;
+}
+
+/* Turunkan lapisan peta agar berada di bawah header & dropdown */
+#map-container {
+  position: relative;
+  z-index: 1 !important;
+}
+
+#map {
+  z-index: 1 !important;
+}
+
+.leaflet-pane,
+.leaflet-top,
+.leaflet-bottom {
+  z-index: 400 !important;
+}
